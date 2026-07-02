@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HoikuShiftAssist サポート</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5faf8;
+      --card: #ffffff;
+      --text: #0f2f35;
+      --muted: #52686d;
+      --accent: #247687;
+      --line: #d4e5e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #071112;
+        --card: #121c1e;
+        --text: #eff8f6;
+        --muted: #b8c9ca;
+        --line: #284247;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 28px;
+    }
+    h1 {
+      line-height: 1.25;
+      margin-top: 0;
+    }
+    h2 {
+      margin-top: 32px;
+    }
+    p, li {
+      color: var(--muted);
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>HoikuShiftAssist サポート</h1>
+      <p>
+        HoikuShiftAssist は、保育園のシフト下書き作成と配置確認を補助するiPhone / iPadアプリです。
+      </p>
+
+      <h2>基本的な使い方</h2>
+      <ol>
+        <li>「設定」で園の開園時間、閉園時間、勤務帯、クラス設定を入力します。</li>
+        <li>「職員」で早番可・遅番可、指定休上限、月間上限時間を入力します。</li>
+        <li>「指定休」で職員ごとの休み希望を登録します。</li>
+        <li>ホームの「シフト下書きを作成 / 更新する」を押します。</li>
+        <li>「確認」で不足や確認ポイントを見直し、CSV / PDFで共有します。</li>
+      </ol>
+
+      <h2>確認の考え方</h2>
+      <p>
+        本アプリはシフトを自動確定するものではありません。
+        作成された下書きと警告をもとに、最終的な勤務表の確認・修正・運用判断は施設側で行ってください。
+      </p>
+
+      <h2>よくある質問</h2>
+      <p><strong>Q. インターネット接続は必要ですか。</strong><br>
+      A. いいえ。アプリの基本処理は端末内で行います。</p>
+      <p><strong>Q. 個人情報は外部に送信されますか。</strong><br>
+      A. いいえ。外部APIやログイン機能はありません。</p>
+      <p><strong>Q. 作成したシフトは共有できますか。</strong><br>
+      A. CSV / PDFとして書き出し、メールや共有メニューから送付できます。</p>
+
+      <h2>お問い合わせ</h2>
+      <p>
+        不具合報告や改善要望は、App Storeのレビュー、または開発者の公開SNS投稿への返信でお知らせください。
+      </p>
+
+      <p><a href="./index.html">トップへ戻る</a> / <a href="./privacy.html">プライバシーポリシー</a></p>
+    </section>
+  </main>
+</body>
+</html>

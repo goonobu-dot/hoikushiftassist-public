@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HoikuShiftAssist</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5faf8;
+      --card: #ffffff;
+      --text: #0f2f35;
+      --muted: #52686d;
+      --accent: #247687;
+      --line: #d4e5e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #071112;
+        --card: #121c1e;
+        --text: #eff8f6;
+        --muted: #b8c9ca;
+        --line: #284247;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: radial-gradient(circle at top left, #d9eff0, transparent 32rem), var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 56px 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: 0 18px 50px rgba(13, 48, 54, 0.08);
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      line-height: 1.2;
+      margin: 0 0 16px;
+    }
+    h2 {
+      margin-top: 32px;
+      font-size: 1.3rem;
+    }
+    p, li {
+      color: var(--muted);
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(36, 118, 135, 0.14);
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <div class="badge">iPhone / iPad App</div>
+      <h1>HoikuShiftAssist</h1>
+      <p>
+        HoikuShiftAssist は、保育園のシフト下書き作成と配置確認を補助するアプリです。
+        開園・閉園時間、クラスごとの必要人数、職員条件、指定休を入力し、月間シフトの下書きと確認ポイントを見直しやすくします。
+      </p>
+      <h2>重要な位置づけ</h2>
+      <p>
+        本アプリはシフト作成と確認を補助するためのツールです。
+        最終的な勤務表の確認、職員配置の判断、法令や自治体基準への適合確認は、必ず施設の担当者が行ってください。
+      </p>
+      <h2>リンク</h2>
+      <ul>
+        <li><a href="./support.html">サポート</a></li>
+        <li><a href="./privacy.html">プライバシーポリシー</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
